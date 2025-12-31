@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>26년 1월 치킨 달력</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>(두둥) 26년 1월 치킨 달력</h1>
+  </header>
+
+  <main class="calendar-wrapper">
+    <div class="calendar">
+      <div class="day-label">Sun</div>
+      <div class="day-label">Mon</div>
+      <div class="day-label">Tue</div>
+      <div class="day-label">Wed</div>
+      <div class="day-label">Thu</div>
+      <div class="day-label">Fri</div>
+      <div class="day-label">Sat</div>
+    </div>
+  </main>
+
+  <!-- 🔥 팝업 HTML 먼저 -->
+  <div id="popup-overlay" class="hidden">
+    <div class="popup">
+        <h3 id="popup-title"></h3>
+      
+        <!-- 🍗 치킨 이미지 -->
+        <img
+          id="popup-image"
+          src="chicken.png"
+          alt="치킨 이미지"
+        />
+      
+        <p id="popup-desc"></p>
+        <button id="popup-close">닫기</button>
+      </div>
+      
+  </div>
+
+  <!-- 🔥 script는 맨 마지막 -->
+  <script src="script.js"></script>
+
+</body>
+</html>
